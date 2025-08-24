@@ -1,0 +1,73 @@
+.container {
+  display: grid;
+  grid-template-columns: 50px 50px;
+  grid-template-rows: repeat(4, 1fr);
+  grid-gap: 25px 10px;
+  justify-content: center;
+}
+.item {
+  background-color: greenyellow;
+  border: 1px solid #fff;
+  padding: 20px;
+  font-size: 30px;
+  text-align: center;
+}
+.container-placement {
+  display: grid;
+}
+.nav-item {
+  background-color: rgb(0, 191, 255);
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ccc;
+  margin: 5px;
+  min-height: 100px;
+}
+.item-1,
+.item-6,
+.item-8 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  grid-template-rows: repeat(4, 1fr); /* 4 rows */
+  gap: 2px; /* Small gap to mimic black lines */
+  width: 400px; /* Adjust size as needed */
+  height: 400px; /* Adjust size as needed */
+  background-color: #000; /* Black background for lines */
+}
+
+.grid-item {
+  border: 2px solid #000; /* Black lines around each cell */
+}
+
+.item1 {
+  grid-column: 1 / 2;
+  grid-row: 1 / 5;
+} /* Yellow vertical left */
+.item2 {
+  grid-column: 2 / 3;
+  grid-row: 1 / 3;
+} /* Red top left */
+.item3 {
+  grid-column: 2 / 3;
+  grid-row: 3 / 5;
+} /* Red bottom left */
+.item4 {
+  grid-column: 3 / 4;
+  grid-row: 1 / 3;
+} /* White top right */
+.item5 {
+  grid-column: 4 / 5;
+  grid-row: 3 / 4;
+} /* Yellow bottom right small */
+.item6 {
+  grid-column: 3 / 5;
+  grid-row: 4 / 5;
+} /* White bottom right large */
+.item7 {
+  grid-column: 1 / 2;
+  grid-row: 4 / 5;
+} /* Yellow bottom left small */

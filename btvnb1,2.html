@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Website Layout</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      /* Container chính */
+      .container {
+        display: grid;
+        grid-template-rows: auto 1fr; /* Navigation, main */
+        min-height: 100vh;
+      }
+
+      /* Navigation */
+      nav {
+        background-color: #34495e;
+        padding: 1rem;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+
+      /* Khu vực sản phẩm */
+      .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 2rem;
+      }
+
+      .product-card {
+        background-color: #f9f9f9;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 1rem;
+        text-align: center;
+        transition: transform 0.2s;
+      }
+
+      .product-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .product-card img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+      }
+
+      .product-card h3 {
+        margin: 0.5rem 0;
+        font-size: 1.2rem;
+      }
+
+      .product-card p {
+        color: #555;
+        margin-bottom: 1rem;
+      }
+
+      .product-card button {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      .product-card button:hover {
+        background-color: #2980b9;
+      }
+
+      /* Responsive điều chỉnh */
+      @media (max-width: 768px) {
+        nav ul {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .products {
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          padding: 1rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .products {
+          grid-template-columns: 1fr;
+        }
+
+        .product-card {
+          padding: 0.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+  
+      <main class="products">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Product 1" />
+          <h3>Sản Phẩm 1</h3>
+          <p>345.000đ</p>
+          <button>Thêm vào giỏ hàng</button>
+        </div>
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Product 2" />
+          <h3>Sản Phẩm 2</h3>
+          <p>142.000đ</p>
+          <button>Thêm vào giỏ hàng</button>
+        </div>
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Product 3" />
+          <h3>Sản Phẩm 3</h3>
+          <p>350.000đ</p>
+          <button>Thêm vào giỏ hàng</button>
+        </div>
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Product 4" />
+          <h3>Sản Phẩm 4</h3>
+          <p>900.000đ</p>
+          <button>Thêm vào giỏ hàng</button>
+        </div>
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Product 5" />
+          <h3>Sản Phẩm 5</h3>
+          <p>500.000đ</p>
+          <button>Thêm vào giỏ hàng</button>
+        </div>
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Product 6" />
+          <h3>Sản Phẩm 6</h3>
+          <p>100.000đ</p>
+          <button>Thêm vào giỏ hàng</button>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
